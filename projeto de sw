@@ -1,0 +1,9 @@
+atrasos = int(input('quantas faltas voce tem?'))
+if atrasos >= 3:
+    print('voce esta suspenso')
+elif atrasos == 2:
+    print('mais uma falta e estara suspenso')
+elif atrasos == 1:
+    print('mais duas faltas e estara suspenso')
+else:
+    print('pode entrar')
